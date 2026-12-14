@@ -255,7 +255,6 @@ Actor KickAttack : FastProjectile
 {
 Damage 3
 DamageType "Kick"
-ProjectileKickBack 500
 Speed 22
 Radius 18
 Height 6
@@ -276,6 +275,7 @@ Obituary "$FO_OB_MPKICK"
 		TNT1 A 0 A_PlaySound("FOOTWALL",CHAN_WEAPON)
 		TNT1 AAAAAA 0 A_CustomMissile("MeleeSmoke",0,0,random(0,360),2,random(0,360))
 		TNT1 A 0 Radius_Quake(2,6,0,5,0)
+		TNT1 A 0 A_RadiusThrust(1200,16)
 		TNT1 A 10
 		Stop
 	DeathOnGround:
@@ -292,7 +292,6 @@ Actor SuperKickAttack : KickAttack
 {
 Damage 15	//*5 more than regualr kick
 DamageType "SuperKick"
-ProjectileKickBack 1250
 Decal "Crack"
 +EXTREMEDEATH
 	States
@@ -307,6 +306,7 @@ Decal "Crack"
 		TNT1 A 0 A_PlaySound("SUPERFIST",CHAN_WEAPON)
 		TNT1 AAAAAA 0 A_CustomMissile("MeleeSmoke",0,0,random(0,360),2,random(0,360))
 		TNT1 A 0 Radius_Quake(4,6,0,5,0)
+		TNT1 A 0 A_RadiusThrust(2200,16)
 		TNT1 A 15
 		Stop
 	}
@@ -315,7 +315,6 @@ Decal "Crack"
 Actor AirKickAttack : KickAttack
 {
 Damage 4
-ProjectileKickBack 500
 Radius 20
 Height 32
 }
@@ -324,7 +323,6 @@ Actor SuperAirKickAttack : KickAttack
 {
 Damage 20	//5* more than air kick
 DamageType "SuperKick"
-ProjectileKickBack 1250
 Radius 20
 Height 32
 Decal "Crack"
@@ -341,6 +339,7 @@ Decal "Crack"
 		TNT1 A 0 A_PlaySound("SUPERFIST",CHAN_WEAPON)
 		TNT1 AAAAAA 0 A_CustomMissile("MeleeSmoke",0,0,random(0,360),2,random(0,360))
 		TNT1 A 0 Radius_Quake(4,6,0,5,0)
+		TNT1 A 0 A_RadiusThrust(2500,16)
 		TNT1 A 15
 		Stop
 	}
@@ -349,7 +348,6 @@ Decal "Crack"
 Actor KickAttackDetectDowned : KickAttack
 {
 Damage 4
-ProjectileKickBack 250
 Speed 40
 Radius 4
 Height 4
@@ -367,7 +365,6 @@ Height 4
 Actor SlideAttack : KickAttack
 {
 Damage 3
-ProjectileKickBack 250
 Speed 37
 Obituary "$FO_OB_MPSLIDEKICK"
 +GHOST
@@ -388,6 +385,7 @@ Obituary "$FO_OB_MPSLIDEKICK"
 		TNT1 A 0 A_PlaySound("SUPERFIST",CHAN_WEAPON)
 		TNT1 AAAAAA 0 A_CustomMissile("MeleeSmoke",0,0,random(0,360),2,random(0,360))
 		TNT1 A 0 Radius_Quake(2,6,0,5,0)
+		TNT1 A 0 A_RadiusThrust(600,32)
 		TNT1 A 10
 		Stop
 	}

@@ -64,9 +64,9 @@ Inventory.ForbiddenTo "Tactical64DoomPlayer","Tactical64DoomPlayer_P","Modern"
 		TNT1 A 0 A_ZoomFactor(1.0)
 		PISF B 2 Bright
 		TNT1 A 0 A_Firecustommissile("BulletCaseSpawn",0,0,0,-10)
-		PISF CDEF 1
-		PISG A 1
-		PISG A 6 A_WeaponReady
+		PISF CD 1
+		PISF EF 1 A_WeaponReady
+		PISG A 8 A_WeaponReady
 		TNT1 A 0 A_Refire
 		Goto Ready
 	Spawn:
@@ -107,8 +107,6 @@ Tag "$FO_TAG_PISTOL"
 		Stop
 	LetsGetStarted:
 		TNT1 A 0 A_TakeInventory("StartWeapon")
-		//PUN1 A 10 A_WeaponReady(WRF_ALLOWZOOM)
-		//PUNS ABC 1 A_WeaponReady(WRF_ALLOWZOOM)
 		TNT1 A 9 A_WeaponReady(WRF_ALLOWZOOM)
 		PUN6 ABCD 1	A_WeaponReady(WRF_ALLOWZOOM)
 		PUNS DE 2 A_WeaponReady(WRF_ALLOWZOOM)
@@ -270,9 +268,9 @@ Tag "$FO_TAG_PISTOL"
 		TNT1 A 0 A_ZoomFactor(1.0)
 		PISF B 2 Bright A_SetAngle(angle + frandom(-1.2,1.2),SPF_INTERPOLATE)
 		TNT1 A 0 A_Firecustommissile("BulletCaseSpawn",0,0,0,-10)
-		PISF CDEF 1
-		PISG A 1
-		PISG A 6 A_WeaponReady(WRF_ALLOWRELOAD)
+		PISF CD 1
+		PISF EF 1 A_WeaponReady(WRF_ALLOWRELOAD)
+		PISG A 8 A_WeaponReady(WRF_ALLOWRELOAD)
 		TNT1 A 0 A_Refire
 		Goto Ready
 	SilenceFire:
@@ -283,9 +281,9 @@ Tag "$FO_TAG_PISTOL"
 		TNT1 A 0 A_ZoomFactor(1.0)
 		P1SF B 2 Bright A_SetAngle(angle + frandom(-0.8,0.8),SPF_INTERPOLATE)
 		TNT1 A 0 A_Firecustommissile("BulletCaseSpawn",0,0,0,-10)
-		P1SF CDEF 1
-		P1SG A 1
-		P1SG A 6 A_WeaponReady(WRF_ALLOWRELOAD|WRF_ALLOWZOOM)
+		P1SF CD 1
+		P1SF EF 1 A_WeaponReady(WRF_ALLOWRELOAD|WRF_ALLOWZOOM)
+		P1SG A 8 A_WeaponReady(WRF_ALLOWRELOAD|WRF_ALLOWZOOM)
 		TNT1 A 0 A_Refire
 		Goto Ready
 	AltFire:

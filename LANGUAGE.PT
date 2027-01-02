@@ -323,7 +323,7 @@ FO_OPTION_MAP = "------------------------------- Seleção do Conjunto de Mapas 
 FO_MAP_SELECT = "Selecione o Conjunto de Mapas =";
 FO_MAP_SELECT_TXT1 = "Essa opção não é automática e deve ser configurada manualmente";
 FO_MAP_SELECT_TXT2 = "antes de começar um novo jogo em uma das Wads suportadas";
-FO_MAP_SELECT_TXT3 = "Você pode usar Doom 2 em Wads não compatíveis.";
+FO_MAP_SELECT_TXT3 = "(Padrão = Doom 2)";
 
 FO_MAP_PROP = "----------------------------- Substituição de Objetos do Mapa -----------------------------";
 

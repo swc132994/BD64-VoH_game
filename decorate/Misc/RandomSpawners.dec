@@ -1302,13 +1302,11 @@ MONSTER
 		TNT1 A 1 A_BossDeath
 		Stop
 	Spawn:
-		CPOS A 0
+		SSWV A 0
 //		TNT1 A 0 A_Jumpif(args[0] == 1,"Doom2")
-//		TNT1 A 0 A_Jumpif(args[0] == 2,"Doom64")
 //		TNT1 A 0 A_Jumpif(args[0] == 3,"GoingDown")
 //		TNT1 A 0 A_Jumpif(args[0] == 4,"DoomZero")
 		TNT1 A 0 A_JumpIf(CallACS("WadCheckerACS") == 1,"Doom2")
-		TNT1 A 0 A_JumpIf(CallACS("WadCheckerACS") == 2,"Doom64")
 		TNT1 A 0 A_JumpIf(CallACS("WadCheckerACS") == 3,"ScytheII")
 		TNT1 A 0 A_JumpIf(CallACS("WadCheckerACS") == 4,"BloodStain")
 		TNT1 A 0 A_JumpIf(CallACS("WadCheckerACS") == 5,"GoingDown")
@@ -1317,7 +1315,6 @@ MONSTER
 	Doom2:
 		TNT1 A 1 A_SpawnItemEx("64WaffenSS",0,0,0,0,0,0,0,SXF_TRANSFERAMBUSHFLAG|SXF_NOCHECKPOSITION|SXF_TRANSFERPOINTERS|SXF_TRANSFERSPECIAL|SXF_CLEARCALLERTID,0,tid)
 		Stop
-	Doom64:
 	ScytheII:
 	BloodStain:
 		TNT1 A 1 A_SpawnItemEx("64ZombieMarine",0,0,0,0,0,0,0,SXF_TRANSFERAMBUSHFLAG|SXF_NOCHECKPOSITION|SXF_TRANSFERPOINTERS|SXF_TRANSFERSPECIAL|SXF_CLEARCALLERTID,0,tid)

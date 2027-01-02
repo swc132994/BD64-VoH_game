@@ -704,7 +704,7 @@ OptionValue "HUDValue"
 OptionValue "WADChecker_Value"
 {
 	1,"Doom 2"
-	2,"Doom 64"
+//	2,"Doom 64"		//Wolfenstein map placements no longer used in BD64 maps
 	3,"Scythe II"
 	4,"Bloodstain"
 	5,"Going Down"

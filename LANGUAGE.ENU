@@ -321,7 +321,7 @@ FO_OPTION_MAP = "\c[Orange]---------- MapSet Selection ----------";
 FO_MAP_SELECT = "Select Mapset =";
 FO_MAP_SELECT_TXT1 = "This option is not automatic and must be configured manually";
 FO_MAP_SELECT_TXT2 = "before starting a new game in one of the supported wads";
-FO_MAP_SELECT_TXT3 = "You can use Doom 2 on non-compatible wads";
+FO_MAP_SELECT_TXT3 = "(Default = Doom 2)";
 
 FO_MAP_PROP = "\c[Orange]---------- Map Prop Replacement ----------";
 

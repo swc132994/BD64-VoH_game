@@ -317,7 +317,7 @@ FO_OPTION_MAP = "\c[Orange]---------- Sélection du pack de niveaux ----------";
 FO_MAP_SELECT = "Sélectionnez pack de niveaux =";
 FO_MAP_SELECT_TXT1 = "Cette option n'est pas automatique et doit être configurée manuellement";
 FO_MAP_SELECT_TXT2 = "avant de commencer une nouvelle partie dans l'un des wads pris en charge";
-FO_MAP_SELECT_TXT3 = "Vous pouvez utiliser Doom 2 sur des wads non compatibles";
+FO_MAP_SELECT_TXT3 = "Par défaut = Doom 2";
 
 FO_MAP_PROP = "\c[Orange]---------- Remplacement des décorations des niveaux ----------";
 
